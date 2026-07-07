@@ -1,0 +1,44 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f7fb;
+}
+
+.app-content {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.app-header {
+  margin-bottom: 24px;
+}
+
+.app-title {
+  margin-bottom: 8px !important;
+}
+
+.person-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.centered {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.books-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.book-list .ant-list-item {
+  padding-inline: 0;
+}
