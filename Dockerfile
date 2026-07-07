@@ -11,6 +11,7 @@ COPY . .
 RUN npm ci
 
 # Spustíme Vite produkční build (vytvoří složku build/ nebo dist/)
+RUN npm run generate:api
 RUN npm run build
 
 # ==========================================
